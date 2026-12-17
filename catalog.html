@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — COLORBOX</title>
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/catalog.css">
+</head>
+
+<body>
+
+
+
+    <header class="header">
+        <div class="header__inner container">
+
+            <a href="index.html" class="logo">COLORBOX</a>
+
+            <nav class="navigation">
+                <a href="catalog.html">Каталог</a>
+                <a href="catalog.html?category=coloring">Раскраски</a>
+                <a href="catalog.html?category=markers">Маркеры</a>
+                <a href="catalog.html?category=pens">Ручки</a>
+            </nav>
+
+            <div class="header__icons">
+
+                <a href="#" aria-label="Поиск">
+                    <img src="images/search.png" alt="Поиск">
+                </a>
+
+                <a href="#" aria-label="Избранное">
+                    <img src="images/favorite.png" alt="Избранное">
+                </a>
+
+                <a href="#" aria-label="Корзина" class="cart-icon">
+                    <img src="images/cart.png" alt="Корзина">
+                    <span id="cart-count" class="cart-count" hidden>0</span>
+                </a>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <main class="catalog container">
+
+
+
+        <div class="breadcrumbs">
+            <a href="index.html">Главная</a>
+            <span>></span>
+            <span>Каталог</span>
+        </div>
+
+
+        <div class="catalog__layout">
+
+
+            <aside class="catalog__sidebar">
+
+                <h2>Фильтры</h2>
+
+
+                <div class="catalog__filter">
+
+                    <input
+                        type="text"
+                        placeholder="Поиск..."
+                        aria-label="Поиск товаров"
+                    >
+
+                </div>
+
+
+                <div class="catalog__filter">
+
+                    <h3>Бренд</h3>
+
+                    <label>
+                        <input type="checkbox">
+                        GuangNa
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Languo
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Grasp
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Infiart
+                    </label>
+
+                </div>
+
+
+                <div class="catalog__filter">
+
+                    <h3>Категория</h3>
+
+                    <label>
+                        <input type="checkbox">
+                        Акриловые маркеры
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Раскраски
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Акриловые ручки
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Наборы
+                    </label>
+
+                </div>
+
+
+                <div class="catalog__filter">
+
+                    <h3>Цена</h3>
+
+                    <input
+                        type="range"
+                        min="0"
+                        max="20000"
+                        value="20000"
+                    >
+
+                    <div class="catalog__price">
+
+                        <span>0 руб.</span>
+                        <span>20.000 руб.</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="catalog__filter">
+
+                    <h3>Количество цветов</h3>
+
+                    <label>
+                        <input type="checkbox">
+                        9–12
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        12–90
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        90–120
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Более 120
+                    </label>
+
+                </div>
+
+            </aside>
+
+
+
+            <section class="catalog__content">
+
+
+                <div class="catalog__heading">
+
+                    <div>
+
+                        <h1>Каталог</h1>
+
+                        <p>Найдено 10 товаров</p>
+
+                    </div>
+
+
+                    <div class="catalog__sorting">
+
+                        <span>Фильтр:</span>
+
+                        <select>
+
+                            <option>Сначала популярные</option>
+
+                            <option>Сначала дешевле</option>
+
+                            <option>Сначала дороже</option>
+
+                            <option>Сначала с высоким рейтингом</option>
+
+                            <option>По названию (А–Я)</option>
+
+                            <option>По названию (Я–А)</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="catalog__grid">
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/LoveStories.png"
+                                alt="Раскраска Hachette Love Stories"
+                            >
+
+                        </div>
+
+                        <div class="catalog-card__info">
+
+                            <h3>Раскраска Hachette</h3>
+
+                            <p>Love Stories</p>
+
+                            <p>Франция</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★★★ (128)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                4.500 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!--2 -->
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/Languo288.png"
+                                alt="Акриловые маркеры Languo 288"
+                            >
+
+                        </div>
+
+                        <div class="catalog-card__info">
+
+                            <h3>Languo</h3>
+
+                            <p>Акриловые маркеры</p>
+
+                            <p>288 цветов</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★★★ (36)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                8.397 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!--3 -->
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/LanguoClick90.png"
+                                alt="Акриловые ручки Languo Click"
+                            >
+
+                        </div>
+
+                        <div class="catalog-card__info">
+
+                            <h3>Languo Click</h3>
+
+                            <p>Акриловые ручки</p>
+
+                            <p>90 цветов</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★★★ (10)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                3.400 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!--4 -->
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/product1.png"
+                                alt="Акриловые ручки Infiart"
+                            >
+
+                        </div>
+
+                        <div class="catalog-card__info">
+
+                            <h3>Infiart</h3>
+
+                            <p>Акриловые ручки</p>
+
+                            <p>120 цветов</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★★★ (256)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                6.058 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!--5 -->
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/product2.png"
+                                alt="Раскраска Hachette 13 Том"
+                            >
+
+                        </div>
+
+                       <div class="catalog-card__info">
+
+                            <h3>
+                                <a href="product.html">Раскраска Hachette</a>
+                            </h3>
+
+                            <p>
+                                <a href="product.html">13 том</a>
+                            </p>
+
+                            <p>Франция</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★★★ (132)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                4.500 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!--6 -->
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/product3.png"
+                                alt="Акриловые маркеры GuangNa"
+                            >
+
+                        </div>
+
+                        <div class="catalog-card__info">
+
+                            <h3>GuangNa</h3>
+
+                            <p>Акриловые маркеры</p>
+
+                            <p>488 цветов</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★★★ (51)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                15.609 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!--7 -->
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/Pixar2.png"
+                                alt="Раскраска Hachette Pixar 2 том"
+                            >
+
+                        </div>
+
+                        <div class="catalog-card__info">
+
+                            <h3>Раскраска Hachette</h3>
+
+                            <p>Pixar, 2 том</p>
+
+                            <p>Франция</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★★★ (128)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                4.500 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!--8 -->
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/Guangna_pen_purple.png"
+                                alt="Фиолетовые акриловые ручки GuangNa"
+                            >
+
+                        </div>
+
+                        <div class="catalog-card__info">
+
+                            <h3>GuangNa</h3>
+
+                            <p>Акриловые ручки</p>
+
+                            <p>12 цветов, 1.0 мм</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★★★ (256)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                716 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!--9 -->
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/Grasp120.png"
+                                alt="Акриловые маркеры Grasp120"
+                            >
+
+                        </div>
+
+                        <div class="catalog-card__info">
+
+                            <h3>Grasp</h3>
+
+                            <p>Акриловые маркеры</p>
+
+                            <p>120 цветов</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★★☆ (36)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                5.438 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!--10 -->
+
+                    <article class="catalog-card">
+
+                        <div class="catalog-card__image">
+
+                            <img
+                                src="images/Guangna_pen_pink.png"
+                                alt="Розовые акриловые ручки GuangNa"
+                            >
+
+                        </div>
+
+                        <div class="catalog-card__info">
+
+                            <h3>GuangNa</h3>
+
+                            <p>Акриловые ручки</p>
+
+                            <p>12 цветов, 1.0 мм</p>
+
+                            <p class="catalog-card__rating">
+                                ★★★☆☆ (10)
+                            </p>
+
+                            <p class="catalog-card__price">
+                                716 руб.
+                            </p>
+
+                            <button type="button">В корзину</button>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+
+    <footer class="footer">
+
+        <div class="footer__inner container">
+
+
+            <div class="footer__column">
+
+                <h3>Помощь</h3>
+
+                <a href="#">Доставка</a>
+
+                <a href="#">Оплата</a>
+
+                <a href="#">Возврат</a>
+
+                <a href="#">Частые вопросы</a>
+
+                <p class="copyright">© 2026 COLORBOX</p>
+
+            </div>
+
+            <div class="footer__column">
+
+                <h3>Контакты</h3>
+
+                <a href="tel:+79111234567">
+                    8 (911) 123-45-67
+                </a>
+
+                <a href="mailto:abcd123@gmail.com">
+                    abcd123@gmail.com
+                </a>
+
+            </div>
+
+            <div class="footer__column footer__social">
+
+                <h3>Социальные сети</h3>
+
+                <div class="social__list">
+
+                    <a href="#" aria-label="Telegram">
+                        <img src="images/telegram.png" alt="Telegram">
+                    </a>
+
+                    <a href="#" aria-label="ВКонтакте">
+                        <img src="images/vk.png" alt="ВКонтакте">
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <img src="images/instagram.png" alt="Instagram">
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <img src="images/tiktok.png" alt="TikTok">
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+<script src="Js/catalog.js"></script>
+<div id="cart-notification" class="cart-notification">
+    Товар добавлен в корзину!
+</div>
+</body>
+</html>

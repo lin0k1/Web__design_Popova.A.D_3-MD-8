@@ -1,0 +1,299 @@
+
+.product-page {
+    padding-top: 24px;
+    padding-bottom: 64px;
+}
+.product-page .breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 28px;
+    font-size: 14px;
+}
+
+.product-page .breadcrumbs a:hover {
+    text-decoration: underline;
+}
+
+/* Основная часть */
+.product-main {
+    align-items: start;
+    margin-bottom: 42px;
+}
+
+/* Галерея */
+.product-gallery {
+    width: 100%;
+}
+
+.product-thumbnails {
+    flex-basis: 76px;
+}
+
+.product-thumbnail {
+    width: 76px;
+    height: 82px;
+    flex-shrink: 0;
+    padding: 4px;
+    border: 1px solid #D9CBA8;
+    border-radius: 8px;
+    background: #FFFFFF;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.product-thumbnail.active {
+    border: 2px solid #DDAF3D;
+}
+
+.product-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.product-carousel {
+    min-width: 0;
+    flex: 1;
+    align-self: stretch;
+    background: #F1D18A;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.product-carousel .carousel-inner,
+.product-carousel .carousel-item {
+    height: 100%;
+}
+
+.product-carousel .carousel-item {
+    text-align: center;
+}
+
+.product-carousel .carousel-item img {
+    width: 100%;
+    height: 430px;
+    object-fit: contain;
+    padding: 18px;
+}
+
+.product-carousel .carousel-control-prev,
+.product-carousel .carousel-control-next {
+    width: 12%;
+    opacity: 0.85;
+}
+
+.product-carousel .carousel-control-prev-icon,
+.product-carousel .carousel-control-next-icon {
+    background-color: #092B4D;
+    border-radius: 50%;
+    background-size: 55%;
+    padding: 17px;
+}
+
+/* Информация о товаре */
+.product-info {
+    padding: 4px 0 0;
+}
+
+.product-country {
+    color: #77736B;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.product-info h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.15;
+    margin-bottom: 8px;
+}
+
+.product-volume {
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.rating-stars {
+    color: #E5B642;
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+.reviews-link {
+    text-decoration: underline;
+}
+
+.product-price {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* Счётчик и кнопка */
+.product-buy {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.quantity-control {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    background: #F1D18A;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.quantity-control button {
+    width: 38px;
+    height: 40px;
+    border: 0;
+    background: transparent;
+    color: #092B4D;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+.quantity-control button:hover {
+    background: #E8BF62;
+}
+
+.quantity-control output {
+    min-width: 34px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.product-add-button {
+    min-height: 40px;
+    padding: 0 24px;
+    border: 0;
+    border-radius: 6px;
+    background: #AA1E1E;
+    color: #FFFFFF;
+    font: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.product-add-button:hover {
+    background: #861919;
+}
+
+/* Таблица кратких характеристик */
+.product-short-info {
+    border-top: 1px solid #BEB8AC;
+}
+
+.product-short-info p,
+.characteristics-list p {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0;
+    padding: 8px 4px;
+    border-bottom: 1px solid #BEB8AC;
+    font-size: 14px;
+}
+
+.product-short-info span,
+.characteristics-list span {
+    color: #68645D;
+}
+
+.product-short-info strong,
+.characteristics-list strong {
+    text-align: right;
+    font-weight: 400;
+}
+
+/* Вкладки Bootstrap */
+.product-details {
+    margin-top: 12px;
+}
+
+.product-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 0;
+}
+
+.product-tabs .nav-link {
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 16px;
+    background: #EFC65F;
+    color: #092B4D;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+}
+
+.product-tabs .nav-link:hover {
+    background: #E5B642;
+}
+
+.product-tabs .nav-link.active {
+    background: #DDAF3D;
+    color: #092B4D;
+}
+
+.product-tab-content {
+    min-height: 145px;
+    padding: 22px;
+    border-radius: 14px;
+    background: #F1D99F;
+    margin-top: 8px;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+.product-tab-content p:last-child {
+    margin-bottom: 0;
+}
+
+.reviews-summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Уведомление о добавлении в корзину */
+.cart-notification {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1100;
+    padding: 14px 20px;
+    border-radius: 8px;
+    background: #092B4D;
+    color: #FFFFFF;
+    font-size: 14px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease;
+}
+
+.cart-notification.show {
+    opacity: 1;
+    visibility: visible;
+}
+

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Раскраска Hachette — 13 том | COLORBOX</title>
+
+    <!-- Bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/product.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header__inner container">
+            <a href="index.html" class="logo">COLORBOX</a>
+
+            <nav class="navigation">
+                <a href="catalog.html">Каталог</a>
+                <a href="catalog.html?category=coloring">Раскраски</a>
+                <a href="catalog.html?category=markers">Маркеры</a>
+                <a href="catalog.html?category=pens">Ручки</a>
+            </nav>
+
+            <div class="header__icons">
+                <a href="#" aria-label="Поиск">
+                    <img src="images/search.png" alt="Поиск">
+                </a>
+                <a href="#" aria-label="Избранное">
+                    <img src="images/favorite.png" alt="Избранное">
+                </a>
+                <a href="#" aria-label="Корзина" class="cart-icon">
+                    <img src="images/cart.png" alt="Корзина">
+                    <span id="cart-count" class="cart-count" hidden>0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="product-page container">
+
+        <div class="breadcrumbs">
+            <a href="index.html">Главная</a>
+            <span>&gt;</span>
+            <a href="catalog.html">Каталог</a>
+            <span>&gt;</span>
+            <a href="catalog.html?category=coloring">Раскраски</a>
+            <span>&gt;</span>
+            <span>Hachette, 13 том</span>
+        </div>
+
+        <!-- Bootstrap грид -->
+        <section class="row g-4 g-lg-5 product-main">
+
+            <div class="col-12 col-lg-6">
+                <div class="product-gallery d-flex flex-column-reverse flex-sm-row align-items-stretch gap-3">
+
+                    <!-- Миниатюры переключают слайды Bootstrap Carousel -->
+                    <div class="product-thumbnails d-flex flex-row flex-sm-column flex-shrink-0 gap-2"
+                        role="group"    
+                        aria-label="Выбрать изображение">
+                        <button class="product-thumbnail active"
+                                type="button"
+                                data-bs-target="#productGallery"
+                                data-bs-slide-to="0"
+                                aria-label="Показать обложку раскраски"
+                                aria-current="true">
+                            <img src="images/product2.png" alt="">
+                        </button>
+
+                        <button class="product-thumbnail"
+                                type="button"
+                                data-bs-target="#productGallery"
+                                data-bs-slide-to="1"
+                                aria-label="Показать развороты раскраски, изображение 1">
+                            <img src="images/13Том1.png" alt="">
+                        </button>
+
+                        <button class="product-thumbnail"
+                                type="button"
+                                data-bs-target="#productGallery"
+                                data-bs-slide-to="2"
+                                aria-label="Показать развороты раскраски, изображение 2">
+                            <img src="images/13Том2.png" alt="">
+                        </button>
+
+                        <button class="product-thumbnail"
+                                type="button"
+                                data-bs-target="#productGallery"
+                                data-bs-slide-to="3"
+                                aria-label="Показать заднюю обложку">
+                            <img src="images/13Том3.png" alt="">
+                        </button>
+                    </div>
+
+                    <!-- Bootstrap Carousel: стрелки листают изображения -->
+                    <div id="productGallery"
+                         class="carousel slide product-carousel"
+                         data-bs-interval="false">
+
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="images/product2.png"
+                                     class="d-block w-100"
+                                     alt="Передняя обложка раскраски Hachette, 13 том">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="images/13Том1.png"
+                                     class="d-block w-100"
+                                     alt="Иллюстрации и развороты раскраски Hachette, 13 том">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="images/13Том2.png"
+                                     class="d-block w-100"
+                                     alt="Другие иллюстрации раскраски Hachette, 13 том">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="images/13Том3.png"
+                                     class="d-block w-100"
+                                     alt="Задняя обложка раскраски Hachette, 13 том">
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev"
+                                type="button"
+                                data-bs-target="#productGallery"
+                                data-bs-slide="prev"
+                                aria-label="Предыдущее изображение">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        </button>
+
+                        <button class="carousel-control-next"
+                                type="button"
+                                data-bs-target="#productGallery"
+                                data-bs-slide="next"
+                                aria-label="Следующее изображение">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+                <div class="product-info">
+                    <p class="product-country">Hachette</p>
+                    <h1>Раскраска Hachette</h1>
+                    <p class="product-volume">Les Grands Classiques · 13 том</p>
+
+                    <div class="product-rating">
+                        <span class="rating-stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span>
+                        <span>5.0</span>
+                        <a href="#reviews-tab" class="reviews-link">132 отзыва</a>
+                    </div>
+
+                    <p class="product-price">4 500 руб.</p>
+
+                    <div class="product-buy">
+                        <div class="quantity-control" role="group" aria-label="Количество товара">
+                            <button type="button" id="quantity-minus" aria-label="Уменьшить количество">−</button>
+                            <output id="quantity-value" aria-live="polite">1</output>
+                            <button type="button" id="quantity-plus" aria-label="Увеличить количество">+</button>
+                        </div>
+
+                        <button type="button" class="product-add-button" id="add-to-cart">
+                            В корзину
+                        </button>
+                    </div>
+
+                    <div class="product-short-info">
+                        <p><span>Издательство</span><strong>Hachette</strong></p>
+                        <p><span>Серия</span><strong>Les Grands Classiques</strong></p>
+                        <p><span>Том</span><strong>13</strong></p>
+                        <p><span>Страна</span><strong>Франция</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bootstrap Nav Tabs: кнопки переключают содержимое одного блока -->
+        <section class="product-details">
+            <h2>Информация о товаре</h2>
+            <div class="nav nav-tabs product-tabs" id="productTabs" role="tablist">
+
+                <button class="nav-link active"
+                        id="description-tab"
+                        data-bs-toggle="tab"
+                        data-bs-target="#description-panel"
+                        type="button"
+                        role="tab"
+                        aria-controls="description-panel"
+                        aria-selected="true">
+                    Описание
+                </button>
+
+                <button class="nav-link"
+                        id="characteristics-tab"
+                        data-bs-toggle="tab"
+                        data-bs-target="#characteristics-panel"
+                        type="button"
+                        role="tab"
+                        aria-controls="characteristics-panel"
+                        aria-selected="false">
+                    Характеристики
+                </button>
+
+                <button class="nav-link"
+                        id="delivery-tab"
+                        data-bs-toggle="tab"
+                        data-bs-target="#delivery-panel"
+                        type="button"
+                        role="tab"
+                        aria-controls="delivery-panel"
+                        aria-selected="false">
+                    Доставка и оплата
+                </button>
+
+                <button class="nav-link"
+                        id="reviews-tab"
+                        data-bs-toggle="tab"
+                        data-bs-target="#reviews-panel"
+                        type="button"
+                        role="tab"
+                        aria-controls="reviews-panel"
+                        aria-selected="false">
+                    Отзывы
+                </button>
+            </div>
+
+            <div class="tab-content product-tab-content" id="productTabsContent">
+
+                <div class="tab-pane fade show active"
+                     id="description-panel"
+                     role="tabpanel"
+                     aria-labelledby="description-tab"
+                     tabindex="0">
+                    <p>
+                        Раскраска по номерам Disney Coloriages Mystères «Les Grands Classiques» Том 13 — это увлекательное творческое хобби для детей и взрослых, которое помогает расслабиться, отвлечься от повседневной суеты и создать яркие иллюстрации любимых героев Disney своими руками.
+                    </p>
+                </div>
+
+                <div class="tab-pane fade"
+                     id="characteristics-panel"
+                     role="tabpanel"
+                     aria-labelledby="characteristics-tab"
+                     tabindex="0">
+                    <div class="characteristics-list">
+                        <p><span>Издательство</span><strong>Hachette</strong></p>
+                        <p><span>Серия</span><strong>Les Grands Classiques</strong></p>
+                        <p><span>Том</span><strong>13</strong></p>
+                        <p><span>Страна</span><strong>Франция</strong></p>
+                        <p><span>Цена</span><strong>4 500 руб.</strong></p>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade"
+                     id="delivery-panel"
+                     role="tabpanel"
+                     aria-labelledby="delivery-tab"
+                     tabindex="0">
+                    <p>
+                        Способы, сроки и стоимость доставки, а также варианты
+                        оплаты уточняются при оформлении заказа.
+                    </p>
+                </div>
+
+                <div class="tab-pane fade"
+                     id="reviews-panel"
+                     role="tabpanel"
+                     aria-labelledby="reviews-tab"
+                     tabindex="0">
+                    <p class="reviews-summary">
+                        <span class="rating-stars">★★★★★</span>
+                        <strong>5.0 из 5</strong>
+                    </p>
+                    <p>Покупала подруге в подарок. Картинки яркие, сочные. Сама раскраска была в обложке прозрачной. Отличное качество! В подарок положили открытку с картинкой из Холодного сердца. Приятно. Советую к покупке.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="cart-notification" id="cart-notification" role="status" aria-live="polite">
+            Товар добавлен в корзину
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__inner container">
+
+            <div class="footer__column">
+                <h2>Помощь</h2>
+                <a href="#">Доставка</a>
+                <a href="#">Оплата</a>
+                <a href="#">Возврат</a>
+                <a href="#">Частые вопросы</a>
+                <p class="copyright">© 2026 COLORBOX</p>
+            </div>
+
+            <div class="footer__column">
+                <h2>Контакты</h2>
+                <a href="tel:+79111234567">8 (911) 123-45-67</a>
+                <a href="mailto:abcd123@gmail.com">abcd123@gmail.com</a>
+            </div>
+
+            <div class="footer__column footer__social">
+                <h2>Социальные сети</h2>
+                <div class="social__list">
+                    <a href="#" aria-label="Telegram">
+                        <img src="images/telegram.png" alt="Telegram">
+                    </a>
+                    <a href="#" aria-label="ВКонтакте">
+                        <img src="images/vk.png" alt="ВКонтакте">
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <img src="images/instagram.png" alt="Instagram">
+                    </a>
+                    <a href="#" aria-label="TikTok">
+                        <img src="images/tiktok.png" alt="TikTok">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Js/product.js"></script>
+</body>
+</html>

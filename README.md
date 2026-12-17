@@ -11,7 +11,7 @@ COLORBOX — интернет-магазин товаров для творче�
 ## Ссылки на проект
 
 - [Опубликованный сайт](https://lin0k1.github.io/Web__design_Popova.A.D_3-MD-8/)
-- [Макет в Figma](ВСТАВИТЬ_ССЫЛКУ)
+- [Макет в Figma](https://www.figma.com/design/MQjJiBbFoxsjCn7ZaJIC0R/1?node-id=2-350&t=E3p8e43tsJLTbded-1)
 - [Отчёт об использовании ИИ](AI-REPORT.md)
 
 ## Страницы сайта
